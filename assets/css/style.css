@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+  text-align: center;
+}
+
+.header {
+  padding: 40px;
+}
+
+.room-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 40px;
+}
+
+.room-card {
+  background: #222;
+  padding: 40px;
+  border-radius: 15px;
+  text-decoration: none;
+  color: white;
+  transition: 0.2s;
+}
+
+.room-card:hover {
+  background: #444;
+}
